@@ -1,0 +1,31 @@
+{
+    "partition_method": "StratifiedGroupKFold",
+    "random_state": 42,
+    "n_splits": 5,
+    "total_records": 30000,
+    "development_records": 24000,
+    "test_records": 6000,
+    "financial_profile_overlap": 0,
+    "files": {
+        "source": {
+            "path": "data/processed/credit_card_default.csv",
+            "size_bytes": 2897399,
+            "sha256": "aa8a2f2e146b67bef572649a3db27561644348da6ce2d460c6f3bb9a8e0fb48d"
+        },
+        "development": {
+            "path": "data/processed/development.csv",
+            "size_bytes": 2318584,
+            "sha256": "766c6706f1c1ae63ada2cd7b2da1780ad88993a243566f315caef241161ac245"
+        },
+        "test": {
+            "path": "data/processed/test.csv",
+            "size_bytes": 579223,
+            "sha256": "522f03ec169973c7b6a878c54786395ea30d1cbbb221473be43c86a75e4a01bc"
+        },
+        "manifest": {
+            "path": "data/processed/split_manifest.csv",
+            "size_bytes": 1128862,
+            "sha256": "3da72f0ded67259a286cfa2a5ffed8d32f7f5e51f247842db8c2e4c5a29fd06a"
+        }
+    }
+}

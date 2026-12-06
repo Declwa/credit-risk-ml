@@ -1,0 +1,9 @@
+variable,statistic,non_default,default
+utilisation_sep,mean,0.4048,0.4915
+utilisation_sep,median,0.265,0.495
+mean_utilisation,mean,0.3515,0.4499
+mean_utilisation,median,0.2379,0.4657
+max_utilisation,mean,0.4767,0.5628
+max_utilisation,median,0.3869,0.6042
+utilisation_change,mean,0.109,0.0921
+utilisation_change,median,0.0109,0.0

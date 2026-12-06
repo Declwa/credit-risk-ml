@@ -1,0 +1,78 @@
+{
+    "dataset": "development",
+    "models": 7,
+    "customers": 24000,
+    "long_prediction_records": 168000,
+    "validation_folds": 5,
+    "reference_threshold": 0.5,
+    "protected_test_records_used": 0,
+    "cv_lock_sha256": "0006f72046df163d3f27c32148597eacbc372ef41f20ac47864baad01c469523",
+    "partition_lock_sha256": "09a5f2e19c8625beadd5eba6aa781acf9b4eeb3b633816e6a8b3aa3a98cc499d",
+    "sources": {
+        "dummy_prior": {
+            "prediction_file": "data/processed/predictions/dummy_oof_predictions.csv",
+            "prediction_sha256": "d6d2c4485d62e93f9da077330b60dd59a2b200e33fbcb25d8ea243f16198ea46",
+            "fold_metrics_sha256": "e142988241cdf319a96ccf5112589b7398ddc076057bbed897a7f9dfc52969e9"
+        },
+        "logistic_raw_unweighted": {
+            "prediction_file": "data/processed/predictions/logistic_raw_oof_predictions.csv",
+            "prediction_sha256": "6cc2de30bbef6d16574eecb02886cfecd81e19c2370091f371e5dd286cda33b1",
+            "fold_metrics_sha256": "bb89330d4cfc664693b2408390c197b36ae33840b7979cb3280971a1348e565c"
+        },
+        "logistic_reduced_unweighted": {
+            "prediction_file": "data/processed/predictions/logistic_reduced_oof_predictions.csv",
+            "prediction_sha256": "3fb432a5345cd98cb0a2ba83dbac2b42f9fff7a81595857af06e08da965ba9cd",
+            "fold_metrics_sha256": "5a6bf1c7b2eeaf5f11c6843a7c187cf8e2d5cb76c68dc8ef6ab478347b83979e"
+        },
+        "logistic_expanded_unweighted": {
+            "prediction_file": "data/processed/predictions/logistic_expanded_oof_predictions.csv",
+            "prediction_sha256": "8bd5bebee48ac52d60143fe8c00c31373d4d07eb0ba24444d6b5dbe61142c66e",
+            "fold_metrics_sha256": "be6a29d7d34e0c21918282fcc2bfb0350079a35c51f3a472f8ce873b0f0c0e5e"
+        },
+        "logistic_raw_balanced": {
+            "prediction_file": "data/processed/predictions/logistic_raw_balanced_oof_predictions.csv",
+            "prediction_sha256": "05671af7d8098c209de9dca442e3a249164a384e5aab575a7f4ba835b8d8bc5c",
+            "fold_metrics_sha256": "d69f7fe535d6f856d215c3dc69314079a4dc8be068b515fb3753d863c25d78df"
+        },
+        "logistic_reduced_balanced": {
+            "prediction_file": "data/processed/predictions/logistic_reduced_balanced_oof_predictions.csv",
+            "prediction_sha256": "66e6af103ea64fd1c01fa79007a3b18e801bd7c02c78d59a9e11dba994ea3ede",
+            "fold_metrics_sha256": "a03d3753d67b81a8cd9eb1c70d37d2778fe065f89843e940f96f0645e745b9bc"
+        },
+        "logistic_expanded_balanced": {
+            "prediction_file": "data/processed/predictions/logistic_expanded_balanced_oof_predictions.csv",
+            "prediction_sha256": "0d49c8164686028f10f0ec50c3b8302dd7d6ed833a1a812810ad610b10fa7681",
+            "fold_metrics_sha256": "c189a5da227e1e5d73e235cd2bf3c81156f2047a3cab575b5a75a8625f8adf95"
+        }
+    },
+    "outputs": {
+        "data/processed/predictions/baseline_predictions_long.csv": {
+            "sha256": "85a6418fd27880aa74a6bc49d8f26c2e3af9df9bae37c372eafa3e94b442056c",
+            "size_bytes": 12838910
+        },
+        "data/processed/predictions/baseline_predictions_wide.csv": {
+            "sha256": "818a993b5d4e9a7c0bd27e5fc41f3492288c9a85ec87e11aa417e13a778a1972",
+            "size_bytes": 4003338
+        },
+        "outputs/tables/baseline_leaderboard.csv": {
+            "sha256": "46f5c999d75a136efff42c48a31aad248f689d5019bc6f32ee8473c283c4022b",
+            "size_bytes": 6992
+        },
+        "outputs/tables/baseline_all_fold_metrics.csv": {
+            "sha256": "d6f4f72251441b5afd22bc486970dde4bf90ddd228aa6666c5415cef69b561de",
+            "size_bytes": 13863
+        },
+        "outputs/tables/baseline_calibration_comparison.csv": {
+            "sha256": "f689b4e5035e1dbed1381056a35455a799475f2d77736cffac7c2ae31da1ff9e",
+            "size_bytes": 9221
+        },
+        "outputs/tables/baseline_threshold_comparison.csv": {
+            "sha256": "913f646149c0389eb534b04a12a3b4c5d8846a91c17afd22e75b5f52ae07f4e3",
+            "size_bytes": 51226
+        },
+        "outputs/tables/baseline_prediction_correlations.csv": {
+            "sha256": "eda2edf4c4b008334a1fda3c42a012fcec5b71d692447f9153e77633085388aa",
+            "size_bytes": 1190
+        }
+    }
+}

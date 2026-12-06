@@ -1,0 +1,113 @@
+{
+    "model": "logistic_expanded_balanced_c_0p01",
+    "model_family": "logistic",
+    "specification": "expanded",
+    "input_features": 37,
+    "requested_parameters": {
+        "C": 0.01,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "solver": "lbfgs",
+        "random_state": 42
+    },
+    "effective_fold_parameters": [
+        {
+            "fold": 1,
+            "parameters": {
+                "C": 0.01,
+                "class_weight": "balanced",
+                "dual": false,
+                "fit_intercept": true,
+                "intercept_scaling": 1,
+                "l1_ratio": 0.0,
+                "max_iter": 3000,
+                "n_jobs": null,
+                "penalty": "deprecated",
+                "random_state": 42,
+                "solver": "lbfgs",
+                "tol": 0.0001,
+                "verbose": 0,
+                "warm_start": false
+            }
+        },
+        {
+            "fold": 2,
+            "parameters": {
+                "C": 0.01,
+                "class_weight": "balanced",
+                "dual": false,
+                "fit_intercept": true,
+                "intercept_scaling": 1,
+                "l1_ratio": 0.0,
+                "max_iter": 3000,
+                "n_jobs": null,
+                "penalty": "deprecated",
+                "random_state": 42,
+                "solver": "lbfgs",
+                "tol": 0.0001,
+                "verbose": 0,
+                "warm_start": false
+            }
+        },
+        {
+            "fold": 3,
+            "parameters": {
+                "C": 0.01,
+                "class_weight": "balanced",
+                "dual": false,
+                "fit_intercept": true,
+                "intercept_scaling": 1,
+                "l1_ratio": 0.0,
+                "max_iter": 3000,
+                "n_jobs": null,
+                "penalty": "deprecated",
+                "random_state": 42,
+                "solver": "lbfgs",
+                "tol": 0.0001,
+                "verbose": 0,
+                "warm_start": false
+            }
+        },
+        {
+            "fold": 4,
+            "parameters": {
+                "C": 0.01,
+                "class_weight": "balanced",
+                "dual": false,
+                "fit_intercept": true,
+                "intercept_scaling": 1,
+                "l1_ratio": 0.0,
+                "max_iter": 3000,
+                "n_jobs": null,
+                "penalty": "deprecated",
+                "random_state": 42,
+                "solver": "lbfgs",
+                "tol": 0.0001,
+                "verbose": 0,
+                "warm_start": false
+            }
+        },
+        {
+            "fold": 5,
+            "parameters": {
+                "C": 0.01,
+                "class_weight": "balanced",
+                "dual": false,
+                "fit_intercept": true,
+                "intercept_scaling": 1,
+                "l1_ratio": 0.0,
+                "max_iter": 3000,
+                "n_jobs": null,
+                "penalty": "deprecated",
+                "random_state": 42,
+                "solver": "lbfgs",
+                "tol": 0.0001,
+                "verbose": 0,
+                "warm_start": false
+            }
+        }
+    ],
+    "random_state": 42,
+    "validation_folds": 5,
+    "reference_threshold": 0.5
+}

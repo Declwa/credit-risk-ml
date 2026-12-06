@@ -1,0 +1,13 @@
+month,repayment_group,customers,defaults,default_rate_percent,ci_lower_percent,ci_upper_percent
+apr,No positive delay code,21561,4023,18.6587,18.1443,19.1843
+apr,Delinquent,2439,1285,52.6855,50.7014,54.6612
+may,No positive delay code,21632,3991,18.4495,17.9382,18.972
+may,Delinquent,2368,1317,55.6166,53.608,57.607
+jun,No positive delay code,21171,3798,17.9396,17.4286,18.4623
+jun,Delinquent,2829,1510,53.3758,51.5341,55.2082
+jul,No positive delay code,20579,3534,17.1728,16.6637,17.6942
+jul,Delinquent,3421,1774,51.8562,50.1807,53.5275
+aug,No positive delay code,20461,3313,16.1918,15.6934,16.7029
+aug,Delinquent,3539,1995,56.3719,54.7319,57.998
+sep,No positive delay code,18605,2567,13.7974,13.3093,14.3004
+sep,Delinquent,5395,2741,50.8063,49.4722,52.1393

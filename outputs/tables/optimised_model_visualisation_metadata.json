@@ -1,0 +1,85 @@
+{
+    "dataset": "development",
+    "distinct_configurations": 118,
+    "shortlisted_candidates": 10,
+    "figures_generated": 12,
+    "resolution_dpi": 300,
+    "new_models_trained": 0,
+    "protected_test_records_used": 0,
+    "comparison_metadata_sha256": "2aa861e3b7c3fa3a164c08514b15d5d534b3aa2129062348a2b2db66e7f3f768",
+    "figure_inventory_sha256": "c03de7fdf2831246b740978ce21ea8a874624fcbc03f1b2fcd164205f8ea1fc5",
+    "figures": [
+        {
+            "figure": "32_model_family_optimisation.png",
+            "size_bytes": 136529,
+            "sha256": "3ee76da2c5d31d4e33ed0a31f01ed4ea156fd1dd896151a79b28dba00b075332",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "33_logistic_regularisation_sensitivity.png",
+            "size_bytes": 287774,
+            "sha256": "8edaeda6dba70e4111bd94acee76217693f3d399b4352205ac1b772724e17bdc",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "34_random_forest_complexity_sensitivity.png",
+            "size_bytes": 336785,
+            "sha256": "74e2ebbee5b0063966609bcd2f2218ca3a957db70c5798c439e3c6c8f5731e74",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "35_xgboost_profile_sensitivity.png",
+            "size_bytes": 405843,
+            "sha256": "507ebe1730884d1290792f08ccc611635a23d372ee20f0e99772296c838ca4ca",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "36_optimised_generalisation_gaps.png",
+            "size_bytes": 222164,
+            "sha256": "4658ff58d88192b70c4c7c81ee78adfcd8595d6eb3cd9b09f9e9ff21a3ec0b78",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "37_model_pareto_frontier.png",
+            "size_bytes": 244738,
+            "sha256": "c1f828dc4cde20d1c60708da2cf61f24d700231b4d8cdea0148a3aa64563410a",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "38_shortlist_roc_curves.png",
+            "size_bytes": 326148,
+            "sha256": "b85a56cc065a2db1e31e449a46d8fe0e2b7d008e08a445b1f5178a6db9fa948f",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "39_shortlist_precision_recall_curves.png",
+            "size_bytes": 341521,
+            "sha256": "33ec52c76fbb14d4a92f53f27d3fd66057a117e4db484040ae907d61741d681e",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "40_shortlist_calibration_curves.png",
+            "size_bytes": 461932,
+            "sha256": "05a067fef71b6a3ad77285d0b1cf42a8d53ee00cd8163ed72ff6cd75bec47b4a",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "41_shortlist_brier_skill.png",
+            "size_bytes": 198777,
+            "sha256": "26223681b6f8bb08af8c122be40d3ce6e15d649582e349667e6af1d692e27976",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "42_shortlist_matched_recall.png",
+            "size_bytes": 411617,
+            "sha256": "de3bc8434f1974e937f3fe623c850c3c89308a505a079f93f7ac76bcc76966f5",
+            "resolution_dpi": 300
+        },
+        {
+            "figure": "43_shortlist_prediction_correlations.png",
+            "size_bytes": 498086,
+            "sha256": "a8359d8afe752ba7c90509bb091797a71ff9288a29a0a53111dfdf8913f4d72f",
+            "resolution_dpi": 300
+        }
+    ]
+}

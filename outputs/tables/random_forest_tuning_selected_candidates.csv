@@ -1,0 +1,5 @@
+selection_role,model,specification,max_depth,min_samples_leaf,class_weight,mean_roc_auc,mean_average_precision,pooled_brier_score,mean_generalisation_gap
+best_discrimination,random_forest_expanded_balanced_d_8_leaf_20,expanded,8,20,balanced,0.7840484510684775,0.5611710394102898,0.17891928134655413,0.03716575211305948
+best_unweighted,random_forest_expanded_unweighted_d_8_leaf_5,expanded,8,5,none,0.7837244931632983,0.5631163284461336,0.13391958648146365,0.04443921106626834
+best_reduced,random_forest_reduced_unweighted_d_8_leaf_20,reduced,8,20,none,0.7833865369019364,0.5597861771480395,0.13390423550968125,0.026021311328190168
+best_probability_quality,random_forest_reduced_unweighted_d_12_leaf_20,reduced,12,20,none,0.782964859353073,0.5590651308137942,0.13378566743688405,0.0516894175646246

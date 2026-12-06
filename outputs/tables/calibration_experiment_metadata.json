@@ -1,0 +1,90 @@
+{
+    "dataset": "development",
+    "evaluation_method": "nested_group_aware_cross_fitted_calibration",
+    "base_models": 10,
+    "calibration_methods": [
+        "uncalibrated",
+        "sigmoid",
+        "isotonic"
+    ],
+    "model_method_combinations": 30,
+    "development_customers": 24000,
+    "development_defaults": 5308,
+    "outer_folds": 5,
+    "inner_folds_per_outer_fold": 4,
+    "base_model_fits": 250,
+    "inner_model_fits": 200,
+    "outer_model_fits": 50,
+    "calibrator_fits": 100,
+    "identity_transformations": 50,
+    "reproduced_references": 10,
+    "prediction_records": 720000,
+    "model_method_fold_records": 150,
+    "calibrator_metadata_records": 150,
+    "paired_comparisons": 240,
+    "best_observed_brier_configuration": "xgboost_expanded_unweighted_slow_learning__sigmoid",
+    "final_model_selected": false,
+    "final_threshold_selected": false,
+    "protected_test_records_used": 0,
+    "dependencies": {
+        "partition_lock.json": "09a5f2e19c8625beadd5eba6aa781acf9b4eeb3b633816e6a8b3aa3a98cc499d",
+        "cv_lock.json": "0006f72046df163d3f27c32148597eacbc372ef41f20ac47864baad01c469523",
+        "calibration_cv_lock.json": "3b520d5d1f8c754e55283daab38df7fc131f003f20039e089d2d7e2843059720",
+        "provisional_candidate_manifest.json": "befff1fe1e79fa0c82e7dd4cfaac215d6120f03d0a786d166c9cbc8669cb47dc",
+        "optimised_model_comparison_metadata.json": "2aa861e3b7c3fa3a164c08514b15d5d534b3aa2129062348a2b2db66e7f3f768"
+    },
+    "outputs": {
+        "outputs/tables/calibration_experiment_leaderboard.csv": {
+            "sha256": "829cd9158ef3bf415ae0d90c105272f41f9e70370e7bda6471a0a9d53ec935f6",
+            "size_bytes": 52445
+        },
+        "outputs/tables/calibration_experiment_fold_metrics.csv": {
+            "sha256": "06efb9a94617d1a766f284d73d57d7671e17656f1502467467f92f6e8ec64819",
+            "size_bytes": 108219
+        },
+        "outputs/tables/calibration_experiment_fold_summary.csv": {
+            "sha256": "50faf512fb5c94df259e12fbd9c5d966641240b95d6dcdcae24d18692939a3d4",
+            "size_bytes": 79336
+        },
+        "outputs/tables/calibration_experiment_pooled_metrics.csv": {
+            "sha256": "fd8322b3f0f6847949a472b6c6830bcc73e9462c1d7eb6594dc3e92173fc6bac",
+            "size_bytes": 21748
+        },
+        "outputs/tables/calibration_experiment_reliability.csv": {
+            "sha256": "791ce45c41161dfd71e41027de3ac7f16f3a4c8fa893876a4da6ea6b987c598d",
+            "size_bytes": 65852
+        },
+        "outputs/tables/calibration_experiment_fit_diagnostics.csv": {
+            "sha256": "2d4ce25a0e76f10442648c7c0c61fabd93688ff580e422d9b47e778b8ef7c366",
+            "size_bytes": 32888
+        },
+        "outputs/tables/calibration_experiment_parameters.csv": {
+            "sha256": "b57a5bfbee3d91ea99011a04c6acc9470e2310c46ceead67f7189ad09f8ff2b0",
+            "size_bytes": 21774
+        },
+        "outputs/tables/calibration_experiment_audit.csv": {
+            "sha256": "4d1bd8bb1c8cdfd9d06ad7dbe27fc668bf0d422993136a4ad2f1fc8502030088",
+            "size_bytes": 3067
+        },
+        "outputs/tables/calibration_experiment_improvements.csv": {
+            "sha256": "93efc82c62a970439b955ea999cb0cec1f8c872638d7cbf57378d93b248f4d35",
+            "size_bytes": 7030
+        },
+        "outputs/tables/calibration_experiment_paired_comparison.csv": {
+            "sha256": "14e5ad17d204471b14c32ac55b2a98cedcd6f34159ff161369f8b5a1d51c9a9f",
+            "size_bytes": 36742
+        },
+        "outputs/tables/calibration_method_summary.csv": {
+            "sha256": "887273cabe740dc0c6d809300558f3b9fc5acc127722d344dafc26a63f0fbae6",
+            "size_bytes": 1144
+        },
+        "data/processed/predictions/calibration_predictions_long.csv": {
+            "sha256": "f090f914aa9210cfb8e7c49d6acc67fdcfba4ed76bd5bba16b993ee647918e60",
+            "size_bytes": 124470662
+        },
+        "data/processed/predictions/calibration_predictions_wide.csv": {
+            "sha256": "2c902cee2c7ee7a384cc6dfca5e121887c5840bd0c9d161df86349e78b9de224",
+            "size_bytes": 14794804
+        }
+    }
+}

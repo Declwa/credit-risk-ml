@@ -1,0 +1,6 @@
+fold,training_records,validation_records,training_defaults,validation_defaults,training_default_rate_percent,validation_default_rate_percent,training_unique_profiles,validation_unique_profiles,financial_profile_overlap
+1,19196,4804,4245,1063,22.114,22.1274,18678,4690,0
+2,19188,4812,4240,1068,22.0971,22.1945,18685,4683,0
+3,19206,4794,4249,1059,22.1233,22.0901,18683,4685,0
+4,19205,4795,4249,1059,22.1244,22.0855,18714,4654,0
+5,19205,4795,4249,1059,22.1244,22.0855,18712,4656,0

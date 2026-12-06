@@ -1,0 +1,5 @@
+selection_role,model,specification,profile,class_weight,max_depth,n_estimators,learning_rate,mean_roc_auc,mean_average_precision,pooled_brier_score,mean_generalisation_gap
+best_discrimination,xgboost_expanded_unweighted_slow_learning,expanded,slow_learning,none,3,500,0.02,0.785195063256525,0.5656102633091867,0.13331350478780982,0.023272223693382443
+best_unweighted,xgboost_expanded_unweighted_slow_learning,expanded,slow_learning,none,3,500,0.02,0.785195063256525,0.5656102633091867,0.13331350478780982,0.023272223693382443
+best_reduced,xgboost_reduced_unweighted_conservative,reduced,conservative,none,3,300,0.03,0.783707520631148,0.5631701160624679,0.13353278293191267,0.015749832952197385
+best_probability_quality,xgboost_expanded_unweighted_slow_learning,expanded,slow_learning,none,3,500,0.02,0.785195063256525,0.5656102633091867,0.13331350478780982,0.023272223693382443

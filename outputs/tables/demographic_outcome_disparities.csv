@@ -1,0 +1,5 @@
+attribute,eligible_groups,excluded_small_groups,highest_rate_group,highest_default_rate_percent,lowest_rate_group,lowest_default_rate_percent,absolute_gap_pp,rate_ratio
+sex_group,2,0,Male,23.9312,Female,20.9334,2.9977,1.1432
+age_group,5,0,60+,28.8889,30-39,20.2478,8.641,1.4268
+education_group,4,1,High school,25.0638,Unknown,6.6421,18.4217,3.7735
+marriage_group,3,1,Other,28.0769,Single,20.8715,7.2054,1.3452

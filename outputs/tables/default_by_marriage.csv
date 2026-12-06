@@ -1,0 +1,5 @@
+marriage_group,customers,defaults,non_defaults,population_share_percent,default_rate_percent,ci_lower_percent,ci_upper_percent,difference_vs_overall_pp,relative_risk_vs_overall,small_group
+Married,10933,2569,8364,45.5542,23.4977,22.7123,24.3016,1.381,1.0624,False
+Other,260,73,187,1.0833,28.0769,22.9644,33.8278,5.9603,1.2695,False
+Single,12759,2663,10096,53.1625,20.8715,20.1752,21.5854,-1.2451,0.9437,False
+Unknown,48,3,45,0.2,6.25,2.1483,16.8354,-15.8667,0.2826,True

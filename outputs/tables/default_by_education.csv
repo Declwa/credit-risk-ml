@@ -1,0 +1,6 @@
+education_group,customers,defaults,non_defaults,population_share_percent,default_rate_percent,ci_lower_percent,ci_upper_percent,difference_vs_overall_pp,relative_risk_vs_overall,small_group
+Graduate school,8465,1642,6823,35.2708,19.3975,18.5691,20.2537,-2.7191,0.8771,False
+High school,3918,982,2936,16.325,25.0638,23.7317,26.4448,2.9471,1.1333,False
+Other,95,6,89,0.3958,6.3158,2.9265,13.1007,-15.8009,0.2856,True
+University,11251,2660,8591,46.8792,23.6423,22.8663,24.4364,1.5257,1.069,False
+Unknown,271,18,253,1.1292,6.6421,4.2424,10.2538,-15.4746,0.3003,False

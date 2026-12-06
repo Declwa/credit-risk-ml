@@ -1,0 +1,209 @@
+{
+    "dataset": {
+        "title": "Default of Credit Card Clients",
+        "creator": "I-Cheng Yeh",
+        "repository": "UCI Machine Learning Repository",
+        "citation_year": 2009,
+        "dataset_id": 350,
+        "doi": "10.24432/C55S3H",
+        "source_url": "https://doi.org/10.24432/C55S3H",
+        "license": "CC BY 4.0",
+        "geography": "Taiwan",
+        "currency": "NTD",
+        "observation_start": "2005-04",
+        "observation_end": "2005-09"
+    },
+    "files": {
+        "raw": {
+            "path": "data/raw/credit_card_default.xls",
+            "size_bytes": 5539328,
+            "sha256": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933"
+        },
+        "processed": {
+            "path": "data/processed/credit_card_default.csv",
+            "size_bytes": 2897399,
+            "sha256": "aa8a2f2e146b67bef572649a3db27561644348da6ce2d460c6f3bb9a8e0fb48d"
+        }
+    },
+    "dataset_statistics": {
+        "raw_records": 30000,
+        "processed_records": 30000,
+        "columns": 25,
+        "potential_predictors": 23,
+        "records_removed": 0,
+        "missing_values": 0,
+        "unique_customer_ids": 30000,
+        "duplicate_customer_ids": 0,
+        "non_default_customers": 23364,
+        "default_customers": 6636,
+        "default_rate": 0.2212,
+        "default_rate_percent": 22.12
+    },
+    "raw_data_quality_audit": {
+        "Undocumented education codes": 345,
+        "Undocumented marriage codes": 54,
+        "Customers with negative bill amounts": 1930,
+        "Negative bill amount observations": 3932,
+        "Customers with repayment code -2": 6561,
+        "Customers with repayment code 0": 21173,
+        "Customers with bills exceeding credit limit": 3931,
+        "Duplicate records excluding customer ID": 35
+    },
+    "validation": {
+        "raw_validation": "passed",
+        "processed_integrity": "passed",
+        "target_preservation": "passed"
+    },
+    "columns": [
+        {
+            "name": "customer_id",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 30000
+        },
+        {
+            "name": "credit_limit",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 81
+        },
+        {
+            "name": "sex",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 2
+        },
+        {
+            "name": "education",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 5
+        },
+        {
+            "name": "marriage",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 4
+        },
+        {
+            "name": "age",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 56
+        },
+        {
+            "name": "repayment_status_sep",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 11
+        },
+        {
+            "name": "repayment_status_aug",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 11
+        },
+        {
+            "name": "repayment_status_jul",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 11
+        },
+        {
+            "name": "repayment_status_jun",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 11
+        },
+        {
+            "name": "repayment_status_may",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 10
+        },
+        {
+            "name": "repayment_status_apr",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 10
+        },
+        {
+            "name": "bill_amount_sep",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 22723
+        },
+        {
+            "name": "bill_amount_aug",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 22346
+        },
+        {
+            "name": "bill_amount_jul",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 22026
+        },
+        {
+            "name": "bill_amount_jun",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 21548
+        },
+        {
+            "name": "bill_amount_may",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 21010
+        },
+        {
+            "name": "bill_amount_apr",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 20604
+        },
+        {
+            "name": "payment_amount_sep",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 7943
+        },
+        {
+            "name": "payment_amount_aug",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 7899
+        },
+        {
+            "name": "payment_amount_jul",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 7518
+        },
+        {
+            "name": "payment_amount_jun",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 6937
+        },
+        {
+            "name": "payment_amount_may",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 6897
+        },
+        {
+            "name": "payment_amount_apr",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 6939
+        },
+        {
+            "name": "default_next_month",
+            "dtype": "int64",
+            "missing_values": 0,
+            "unique_values": 2
+        }
+    ]
+}

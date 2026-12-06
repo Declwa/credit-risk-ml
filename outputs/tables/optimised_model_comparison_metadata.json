@@ -1,0 +1,82 @@
+{
+    "dataset": "development",
+    "customers": 24000,
+    "evaluated_experiment_entries": 127,
+    "distinct_configurations": 118,
+    "reproduced_reference_configurations": 9,
+    "model_fold_results_audited": 635,
+    "prediction_records_audited": 3048000,
+    "selection_roles": 12,
+    "unique_shortlisted_candidates": 10,
+    "pareto_efficient_candidates": 2,
+    "matched_recall_targets": [
+        0.4,
+        0.6,
+        0.8
+    ],
+    "primary_metric": "mean_roc_auc",
+    "final_model_selected": false,
+    "protected_test_records_used": 0,
+    "dependencies": {
+        "partition_lock.json": "09a5f2e19c8625beadd5eba6aa781acf9b4eeb3b633816e6a8b3aa3a98cc499d",
+        "cv_lock.json": "0006f72046df163d3f27c32148597eacbc372ef41f20ac47864baad01c469523",
+        "ml_baseline_metadata.json": "1562f6a6ff896a7a1fb4d656a681a0ee2cb59eb0239d3a2784b2d7b1aba913e0",
+        "logistic_tuning_metadata.json": "3838a6cf778b5b2226656ea27020bd41a32b24a265209e16ba3c7dac75205257",
+        "random_forest_tuning_metadata.json": "388246edf4fff4d4e70ac716d7fd825269e960f8a67a80f5faf9350f41a90ad4",
+        "xgboost_tuning_metadata.json": "ac6d083d7c7e904cc9a2000baafd3ab33d63007220f0451214db6271b7753d6a"
+    },
+    "outputs": {
+        "outputs/tables/optimised_model_leaderboard.csv": {
+            "sha256": "c4970d36e97a79dbeba58fa8f1c9d33beba48cc69fb8ae86dfad69447e931a81",
+            "size_bytes": 157036
+        },
+        "outputs/tables/unique_model_leaderboard.csv": {
+            "sha256": "be85c29187a39d23c2055ee44fdbf4589dfda5596743e283ac0556d729bd9de4",
+            "size_bytes": 147895
+        },
+        "outputs/tables/optimisation_audit.csv": {
+            "sha256": "cdc234a1f5c93800fede27d2759fce6ccfe22bb528f4741a3ab71fcf427e135d",
+            "size_bytes": 10119
+        },
+        "outputs/tables/model_family_improvements.csv": {
+            "sha256": "2ffe090d3c38320bbff9b4df29bccc55e45ea36fe6c5a7fe97317343c11ed8b6",
+            "size_bytes": 1076
+        },
+        "outputs/tables/model_pareto_frontier.csv": {
+            "sha256": "c7e734a0da0c29f53af933ac3759165fe9a5235934e9052c67bb818fe8cba81b",
+            "size_bytes": 4159
+        },
+        "outputs/tables/model_candidate_roles.csv": {
+            "sha256": "6a7558f8494608d6ffb33cc08aa62351969ad41e8c9bbfd1b9e41e324fd0b70b",
+            "size_bytes": 1869
+        },
+        "outputs/tables/model_shortlist.csv": {
+            "sha256": "f09930ffb413b97d2babed1b8efdc49cab27be02bb8a528b59e952c41dfc31a6",
+            "size_bytes": 14327
+        },
+        "outputs/tables/shortlist_matched_recall.csv": {
+            "sha256": "dc0798efb31d56a18ba75a3a9c9540ef858e797d26b705baf672c90f9a17c57d",
+            "size_bytes": 6888
+        },
+        "outputs/tables/shortlist_calibration.csv": {
+            "sha256": "dfedcf58b26ca068ce92fc81f3366137698ad54f10672f498003458753964213",
+            "size_bytes": 15788
+        },
+        "data/processed/predictions/shortlist_predictions_long.csv": {
+            "sha256": "0f9a1efa2930c5f16e0fd2556f08b8710bff3f5b8032a03d0f443d1b80d65283",
+            "size_bytes": 22191434
+        },
+        "data/processed/predictions/shortlist_predictions_wide.csv": {
+            "sha256": "346dc718e281d25f8f42094b1b4d22cc3d542589c59d4a0d0c4cb04497efa44e",
+            "size_bytes": 5434245
+        },
+        "outputs/tables/shortlist_prediction_correlations.csv": {
+            "sha256": "40fcdc12f1e05e22307d4dc23dfd7fbccb293229296c303d2e19a965ad25ecb8",
+            "size_bytes": 2561
+        },
+        "outputs/tables/provisional_candidate_manifest.json": {
+            "sha256": "befff1fe1e79fa0c82e7dd4cfaac215d6120f03d0a786d166c9cbc8669cb47dc",
+            "size_bytes": 75248
+        }
+    }
+}

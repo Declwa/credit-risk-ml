@@ -1,0 +1,25 @@
+{
+    "dataset": "development",
+    "method": "nested_stratified_group_cross_fitting",
+    "development_customers": 24000,
+    "outer_folds": 5,
+    "inner_folds_per_outer_fold": 4,
+    "inner_fold_records": 20,
+    "manifest_records": 96000,
+    "base_random_state": 42,
+    "inner_random_states": [
+        43,
+        44,
+        45,
+        46,
+        47
+    ],
+    "maximum_prevalence_deviation": 0.02,
+    "manifest_sha256": "0cad9587ef7d83ae0ee4c4b5112ae99023f22d49534a8ae0d1632b76d65aeeba",
+    "summary_sha256": "9cc14241e3706279f27795c30757b9518855e7656613d7a22bc3a915e9d33074",
+    "partition_lock_sha256": "09a5f2e19c8625beadd5eba6aa781acf9b4eeb3b633816e6a8b3aa3a98cc499d",
+    "cv_lock_sha256": "0006f72046df163d3f27c32148597eacbc372ef41f20ac47864baad01c469523",
+    "candidate_manifest_sha256": "befff1fe1e79fa0c82e7dd4cfaac215d6120f03d0a786d166c9cbc8669cb47dc",
+    "comparison_metadata_sha256": "2aa861e3b7c3fa3a164c08514b15d5d534b3aa2129062348a2b2db66e7f3f768",
+    "protected_test_records_used_for_modelling": 0
+}

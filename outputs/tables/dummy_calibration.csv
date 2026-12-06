@@ -1,0 +1,2 @@
+model,bin,lower_bound,upper_bound,customers,defaults,population_share,mean_predicted_probability,observed_default_rate,calibration_gap,absolute_calibration_gap
+dummy_prior,3,0.2,0.30000000000000004,24000,5308,1.0,0.2211664778231718,0.22116666666666668,-1.888434948693618e-07,1.888434948693618e-07

@@ -1,0 +1,5 @@
+utilisation_group,delinquency_group,customers,defaults,default_rate_percent
+Non-positive mean utilisation,Historical delinquency,470,174,37.0213
+Non-positive mean utilisation,No positive delay code,362,112,30.9392
+Positive mean utilisation,Historical delinquency,7532,3257,43.2422
+Positive mean utilisation,No positive delay code,15636,1765,11.2881

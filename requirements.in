@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+shap
+matplotlib
+seaborn
+statsmodels
+requests
+python-calamine
+joblib
+jupyter
+pytest
+pytest-cov

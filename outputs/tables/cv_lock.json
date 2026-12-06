@@ -1,0 +1,9 @@
+{
+    "method": "StratifiedGroupKFold",
+    "random_state": 42,
+    "n_splits": 5,
+    "development_records": 24000,
+    "manifest_sha256": "5d3ed740cccf514990dd45ad92932f31db437a5f0089255b0d4f8b1e73e107eb",
+    "split_manifest_sha256": "3da72f0ded67259a286cfa2a5ffed8d32f7f5e51f247842db8c2e4c5a29fd06a",
+    "development_sha256": "766c6706f1c1ae63ada2cd7b2da1780ad88993a243566f315caef241161ac245"
+}

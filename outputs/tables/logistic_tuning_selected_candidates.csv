@@ -1,0 +1,5 @@
+selection_role,model,specification,C,class_weight,mean_roc_auc,mean_average_precision,pooled_brier_score,mean_generalisation_gap
+best_discrimination,logistic_expanded_balanced_c_0p01,expanded,0.01,balanced,0.7791463187089537,0.5432517311296683,0.18288075286078204,0.002940010953653438
+best_unweighted,logistic_expanded_unweighted_c_0p01,expanded,0.01,none,0.7785524086359586,0.547392418638772,0.13518837278546436,0.0025957827959509627
+best_reduced,logistic_reduced_balanced_c_0p1,reduced,0.1,balanced,0.7773791087264884,0.5475167436391702,0.18205132195236684,0.0019149953123543506
+best_probability_quality,logistic_expanded_unweighted_c_0p1,expanded,0.1,none,0.7782622816987171,0.5506038207772181,0.13480286348626702,0.003650798742690986
